@@ -1,0 +1,93 @@
+/* Color System */
+:root {
+  --bg: #0f172a;
+  --surface: #111827;
+  --text-primary: #e5e7eb;
+  --text-secondary: #9ca3af;
+  --accent: #3b82f6;
+  --accent-hover: #2563eb;
+}
+
+/* Reset + Base */
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background-color: var(--bg);
+  color: var(--text-primary);
+}
+
+/* Hero Section */
+.hero {
+  height: 100vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  padding: 20px;
+}
+
+/* Name */
+.name {
+  font-size: 3rem;
+  margin: 0;
+  line-height: 1.2;
+}
+
+/* Highlight */
+.highlight {
+  color: var(--accent);
+}
+
+/* Tagline */
+.tagline {
+  font-size: 1.2rem;
+  color: var(--text-secondary);
+  margin: 15px 0;
+  max-width: 500px;
+}
+
+/* Button */
+.btn {
+  text-decoration: none;
+  color: white;
+  background-color: var(--accent);
+  padding: 10px 20px;
+  border-radius: 6px;
+  transition: background 0.3s ease;
+}
+
+.btn:hover {
+  background-color: var(--accent-hover);
+}
+
+.navbar {
+  position: fixed;
+  bottom: 20px;
+  left: 50%;
+  transform: translateX(-50%);
+
+  background-color: rgba(17, 24, 39, 0.8);
+  backdrop-filter: blur(10px);
+
+  padding: 10px 20px;
+  border-radius: 12px;
+
+  display: flex;
+  gap: 20px;
+
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.4);
+}
+
+.nav-links {
+    list-style: none;
+    display: flex;
+    gap: 20px;
+    padding: 0;
+    margin: 0;
+
+    text-decoration: none;
+    color: var(--accent);
+    font-weight: 500;
+    transition: color 0.3 ease;
+}
